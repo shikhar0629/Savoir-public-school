@@ -1,5 +1,5 @@
 import { cookies } from 'next/headers';
-import { passwordOK, token, sameOrigin } from '@/lib/admin';
+import { passwordOK, token, sameOrigin } from '../../../../lib/admin'
 export async function POST(req){
   if(!sameOrigin(req)) return Response.json({error:'Bad origin'},{status:403});
   const { password } = await req.json();
