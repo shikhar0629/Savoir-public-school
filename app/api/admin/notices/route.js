@@ -1,4 +1,4 @@
-import { authorized, listNotices, init, db, sameOrigin } from '@/lib/admin';
+import { authorized, listNotices, init, db, sameOrigin } from '../../../../lib/admin';
 export async function GET(){
   if(!(await authorized())) return Response.json({error:'Unauthorized'},{status:401});
   return Response.json({notices: await listNotices()});
